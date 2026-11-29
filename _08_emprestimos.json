@@ -1,0 +1,10 @@
+[
+    {
+        "codigo": "001",
+        "codigo_leitor": "003",
+        "codigo_livro": "006",
+        "data_emprestimo": "25/11/2026",
+        "status": "Devolvido",
+        "data_devolucao": "26/11/2026"
+    }
+]

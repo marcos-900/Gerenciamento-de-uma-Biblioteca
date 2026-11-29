@@ -1,0 +1,30 @@
+[
+    {
+        "codigo": "001",
+        "cpf": "12345678901",
+        "nome": "Pedro Valerio dos Santos",
+        "telefone": "87988887777",
+        "email": "pedro.santos@email.com"
+    },
+    {
+        "codigo": "002",
+        "cpf": "98765432100",
+        "nome": "Ana Clara Oliveira",
+        "telefone": "87977775555",
+        "email": "ana.clara@email.com"
+    },
+    {
+        "codigo": "006",
+        "cpf": "35498765455",
+        "nome": "Luis",
+        "telefone": "7800000000",
+        "email": "Luisdograu"
+    },
+    {
+        "codigo": "003",
+        "cpf": "16173579448",
+        "nome": "Marcos Antônio Neto Angelim",
+        "telefone": "87991804473",
+        "email": "marcos@angelim.gmail.com"
+    }
+]
