@@ -1,0 +1,58 @@
+[
+    {
+        "codigo": "004",
+        "titulo": "A Revolução dos Bichos",
+        "autor": "George Orwell",
+        "editora": "Canpanhia das Letras",
+        "ano": 1945,
+        "quantidade": 3
+    },
+    {
+        "codigo": "005",
+        "titulo": "O Alquimista",
+        "autor": "Paulo Coelho",
+        "editora": "Rocco",
+        "ano": 1988,
+        "quantidade": 21
+    },
+    {
+        "codigo": "006",
+        "titulo": "Harry Potter e a Pedra Filosofal",
+        "autor": "J. K. Rowlling",
+        "editora": "Rocco",
+        "ano": 1997,
+        "quantidade": 7
+    },
+    {
+        "codigo": "007",
+        "titulo": "A Vida dos Estoicos",
+        "autor": "Ryan Holiday",
+        "editora": "Intrínseca",
+        "ano": 2021,
+        "quantidade": 4
+    },
+    {
+        "codigo": "008",
+        "titulo": "Breve História da Ciência Moderna",
+        "autor": "Marco Braga",
+        "editora": "Zahar",
+        "ano": 2008,
+        "quantidade": 9
+    },
+    {
+        "codigo": "009",
+        "titulo": "Newton",
+        "autor": "Isaac Newton",
+        "editora": "Contraporto",
+        "ano": 2002,
+        "quantidade": 14
+    },
+    {
+        "codigo": "010",
+        "titulo": "George Muller",
+        "autor": "Núbia Siqueira",
+        "editora": "Unipro",
+        "ano": 2025,
+        "quantidade": 25
+    }
+]
