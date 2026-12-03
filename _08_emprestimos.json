@@ -1,0 +1,26 @@
+[
+    {
+        "codigo": "001",
+        "codigo_leitor": "003",
+        "codigo_livro": "006",
+        "data_emprestimo": "25/11/2026",
+        "status": "Devolvido",
+        "data_devolucao": "26/11/2026"
+    },
+    {
+        "codigo": "002",
+        "codigo_leitor": "003",
+        "codigo_livro": "008",
+        "data_emprestimo": "30/11/2026",
+        "status": "Devolvido",
+        "data_devolucao": "30/11/2026"
+    },
+    {
+        "codigo": "003",
+        "codigo_leitor": "007",
+        "codigo_livro": "010",
+        "data_emprestimo": "01/12/2026",
+        "status": "Devolvido",
+        "data_devolucao": "01/12/2026"
+    }
+]
